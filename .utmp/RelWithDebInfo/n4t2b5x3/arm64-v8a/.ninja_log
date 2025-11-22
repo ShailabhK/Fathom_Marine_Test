@@ -1,0 +1,19 @@
+# ninja log v5
+74	2222	7854225596465543	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	62cbdc108157996d
+59	2240	7854225596491923	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	668658fc4939540a
+86	2442	7854225598632061	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	31dd83fe242397f0
+31	2260	7854225596855928	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f3601b8bd3a226b8
+1	2328	7854225597503857	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d0a1e023c68a0ae1
+102	2273	7854225596978370	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	51c20538bcd40240
+2909	3316	7854225607333710	C:/Shailabh/Unity Projects/Fathom_Marine_Test/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/n4t2b5x3/obj/arm64-v8a/libgame.so	23c830b5d449d08
+44	2615	7854225600354711	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6328a118f269280b
+19	2909	7854225603259549	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	88046e2ab2a28195
+54	2896	7854343831397977	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	668658fc4939540a
+20	2960	7854343832005227	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f3601b8bd3a226b8
+96	2987	7854343832300589	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	51c20538bcd40240
+110	3076	7854343833307630	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	62cbdc108157996d
+37	3131	7854343833803723	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d0a1e023c68a0ae1
+125	3233	7854343834883717	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	31dd83fe242397f0
+83	3503	7854343837609859	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6328a118f269280b
+68	3657	7854343839123612	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	88046e2ab2a28195
+3657	4040	7854343842964708	C:/Shailabh/Unity Projects/Fathom_Marine_Test/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/n4t2b5x3/obj/arm64-v8a/libgame.so	23c830b5d449d08

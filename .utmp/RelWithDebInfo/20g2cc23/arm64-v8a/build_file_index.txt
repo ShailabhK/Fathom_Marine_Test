@@ -1,0 +1,2 @@
+C:\Shailabh\Unity Projects\Fathom_Marine_Test\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Shailabh\Unity Projects\Fathom_Marine_Test\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

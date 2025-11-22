@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042793060944",
+    "project_id": "fathommarinetest",
+    "storage_bucket": "fathommarinetest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042793060944:android:63abb96b35c03378ac0f55",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.Fathom_Marine_Test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASmDOAz5Gj9EbIrKTZa7vgTTDr7zET07o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">1042793060944</string>
+  <string name="google_storage_bucket" translatable="false">fathommarinetest.firebasestorage.app</string>
+  <string name="project_id" translatable="false">fathommarinetest</string>
+  <string name="google_api_key" translatable="false">AIzaSyASmDOAz5Gj9EbIrKTZa7vgTTDr7zET07o</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyASmDOAz5Gj9EbIrKTZa7vgTTDr7zET07o</string>
+  <string name="google_app_id" translatable="false">1:1042793060944:android:63abb96b35c03378ac0f55</string>
+</resources>
